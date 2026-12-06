@@ -2,6 +2,23 @@
 
 Navigation and estimation math for PNT.
 
+## Ecosystem Map
+
+```mermaid
+%%{init: {'theme':'neutral'}}%%
+graph TD
+    atheris(atheris) --> pntos(pntos)
+    atheris --> codecs(device codecs)
+    pntos --> pntaspn(pnt-aspn)
+    pntos --> aspn("aspn · aspn-lcm")
+    pntaspn --> aspn
+    pntaspn --> primitives(pnt-primitives)
+    aspnmon(aspnmon) --> aspn
+
+    classDef here stroke:#3b82f6,stroke-width:3px;
+    class primitives here;
+```
+
 | | |
 |---|---|
 | `estimation` | Filters, smoothers, typed state layout, gating statistics |
